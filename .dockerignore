@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.env
+data
+*.sqlite
+*.db
+*.log
+.claude
+.taskmaster
+.scud
+prd.md

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.db
+*.sqlite
+data/
+browser-state/
+.env
+*.log
